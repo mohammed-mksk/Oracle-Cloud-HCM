@@ -1,0 +1,4 @@
+METADATA|PersonNationalIdentifier|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|LegislationCode|NationalIdentifierType|NationalIdentifierNumber|PrimaryFlag
+DATA|PersonNationalIdentifier|CUSTOM|EMP001|2024-01-15|4712-12-31|US|SSN|987-65-4320|Y
+DATA|PersonNationalIdentifier|CUSTOM|EMP002|2024-02-01|4712-12-31|US|SSN|987-65-4321|Y
+DATA|PersonNationalIdentifier|CUSTOM|EMP003|2024-03-10|4712-12-31|US|SSN|987-65-4322|Y

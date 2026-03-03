@@ -1,0 +1,4 @@
+METADATA|WorkRelationship|SourceSystemOwner|SourceSystemId|DateStart|WorkerType|LegalEmployerName|PrimaryFlag|ActualTerminationDate|ReasonCode
+DATA|WorkRelationship|CUSTOM|WR-EMP001|2024-01-15|E|ABC Corporation|Y||
+DATA|WorkRelationship|CUSTOM|WR-EMP002|2024-02-01|E|ABC Corporation|Y||
+DATA|WorkRelationship|CUSTOM|WR-EMP003|2024-03-10|C|ABC Corporation|Y||

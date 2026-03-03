@@ -1,0 +1,4 @@
+METADATA|PersonEmail|SourceSystemOwner|SourceSystemId|DateFrom|DateTo|EmailType|EmailAddress|PrimaryFlag
+DATA|PersonEmail|CUSTOM|EMP001|2024-01-15|4712-12-31|W1|john.smith@company.com|Y
+DATA|PersonEmail|CUSTOM|EMP002|2024-02-01|4712-12-31|W1|sarah.johnson@company.com|Y
+DATA|PersonEmail|CUSTOM|EMP003|2024-03-10|4712-12-31|W1|david.williams@company.com|Y

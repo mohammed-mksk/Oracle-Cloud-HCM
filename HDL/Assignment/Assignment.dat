@@ -1,0 +1,4 @@
+METADATA|Assignment|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|AssignmentNumber|AssignmentType|AssignmentStatusTypeCode|BusinessUnitShortCode|LegalEmployerName|WorkerType|JobCode|GradeCode|LocationCode|PositionCode|DepartmentName|PrimaryFlag|PersonNumber
+DATA|Assignment|CUSTOM|ASG-EMP001|2024-01-15|4712-12-31|E-EMP001|E|ACTIVE_PROCESS|US_BU|ABC Corporation|E|IT_ANALYST|G05|NEW_YORK_HQ||IT Department|Y|EMP001
+DATA|Assignment|CUSTOM|ASG-EMP002|2024-02-01|4712-12-31|E-EMP002|E|ACTIVE_PROCESS|US_BU|ABC Corporation|E|HR_SPECIALIST|G04|CHICAGO_OFF||HR Department|Y|EMP002
+DATA|Assignment|CUSTOM|ASG-EMP003|2024-03-10|4712-12-31|C-EMP003|C|ACTIVE_PROCESS|US_BU|ABC Corporation|C|CONSULTANT|G06|LA_OFFICE||Finance Department|Y|EMP003

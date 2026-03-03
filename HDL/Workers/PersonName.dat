@@ -1,0 +1,4 @@
+METADATA|PersonName|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|LegislationCode|LastName|FirstName|MiddleNames|Title|Suffix|DisplayName|ListName|KnownAs|PreviousLastName
+DATA|PersonName|CUSTOM|EMP001|2024-01-15|4712-12-31|US|Smith|John|Michael|Mr.||John Smith|Smith, John|John|
+DATA|PersonName|CUSTOM|EMP002|2024-02-01|4712-12-31|US|Johnson|Sarah|Anne|Ms.||Sarah Johnson|Johnson, Sarah|Sarah|
+DATA|PersonName|CUSTOM|EMP003|2024-03-10|4712-12-31|US|Williams|David|James|Mr.||David Williams|Williams, David|Dave|

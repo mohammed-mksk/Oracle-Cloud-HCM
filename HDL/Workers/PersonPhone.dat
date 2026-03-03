@@ -1,0 +1,4 @@
+METADATA|PersonPhone|SourceSystemOwner|SourceSystemId|DateFrom|DateTo|PhoneType|PhoneAreaCode|PhoneNumber|PhoneExtension|PrimaryFlag
+DATA|PersonPhone|CUSTOM|EMP001|2024-01-15|4712-12-31|W1|212|555-1001||Y
+DATA|PersonPhone|CUSTOM|EMP002|2024-02-01|4712-12-31|W1|312|555-2002||Y
+DATA|PersonPhone|CUSTOM|EMP003|2024-03-10|4712-12-31|W1|213|555-3003||Y
