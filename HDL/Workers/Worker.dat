@@ -1,0 +1,4 @@
+METADATA|Worker|PersonId|PersonNumber|StartDate|DateOfBirth|BloodType|CountryOfBirth|RegionOfBirth|TownOfBirth|SourceSystemOwner|SourceSystemId
+DATA|Worker||EMP001|2024-01-15|1990-06-20||US||New York|CUSTOM|EMP001
+DATA|Worker||EMP002|2024-02-01|1985-03-12||US||Chicago|CUSTOM|EMP002
+DATA|Worker||EMP003|2024-03-10|1992-11-05||US||Los Angeles|CUSTOM|EMP003

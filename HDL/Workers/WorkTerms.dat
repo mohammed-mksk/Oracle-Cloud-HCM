@@ -1,0 +1,4 @@
+METADATA|WorkTerms|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|AssignmentNumber|AssignmentType|AssignmentStatusTypeCode|BusinessUnitShortCode|LegalEmployerName|WorkerType|HourlySalariedCode|PayrollName
+DATA|WorkTerms|CUSTOM|WT-EMP001|2024-01-15|4712-12-31|WT-EMP001|ET|ACTIVE_PROCESS|US_BU|ABC Corporation|E|S|US Monthly Payroll
+DATA|WorkTerms|CUSTOM|WT-EMP002|2024-02-01|4712-12-31|WT-EMP002|ET|ACTIVE_PROCESS|US_BU|ABC Corporation|E|S|US Monthly Payroll
+DATA|WorkTerms|CUSTOM|WT-EMP003|2024-03-10|4712-12-31|WT-EMP003|ET|ACTIVE_PROCESS|US_BU|ABC Corporation|C|H|US Hourly Payroll

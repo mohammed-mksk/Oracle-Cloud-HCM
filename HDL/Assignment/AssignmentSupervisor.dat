@@ -1,0 +1,4 @@
+METADATA|AssignmentSupervisor|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|AssignmentNumber|ManagerType|ManagerPersonNumber|PrimaryFlag
+DATA|AssignmentSupervisor|CUSTOM|ASMGR-EMP001|2024-01-15|4712-12-31|E-EMP001|LINE_MANAGER|MGR001|Y
+DATA|AssignmentSupervisor|CUSTOM|ASMGR-EMP002|2024-02-01|4712-12-31|E-EMP002|LINE_MANAGER|MGR001|Y
+DATA|AssignmentSupervisor|CUSTOM|ASMGR-EMP003|2024-03-10|4712-12-31|C-EMP003|LINE_MANAGER|MGR002|Y

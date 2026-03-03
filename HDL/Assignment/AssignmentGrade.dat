@@ -1,0 +1,4 @@
+METADATA|AssignmentGrade|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|AssignmentNumber|GradeCode|GradeLadderName|GradeStepName
+DATA|AssignmentGrade|CUSTOM|AGR-EMP001|2024-01-15|4712-12-31|E-EMP001|G05|US Grade Ladder|Step 3
+DATA|AssignmentGrade|CUSTOM|AGR-EMP002|2024-02-01|4712-12-31|E-EMP002|G04|US Grade Ladder|Step 2
+DATA|AssignmentGrade|CUSTOM|AGR-EMP003|2024-03-10|4712-12-31|C-EMP003|G06|US Grade Ladder|Step 4

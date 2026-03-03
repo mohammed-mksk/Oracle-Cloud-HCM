@@ -1,0 +1,4 @@
+METADATA|PersonAddress|SourceSystemOwner|SourceSystemId|EffectiveStartDate|EffectiveEndDate|AddressType|AddressLine1|AddressLine2|TownOrCity|Region1|PostalCode|Country|PrimaryFlag
+DATA|PersonAddress|CUSTOM|EMP001|2024-01-15|4712-12-31|HOME|123 Main Street|Apt 4B|New York|NY|10001|US|Y
+DATA|PersonAddress|CUSTOM|EMP002|2024-02-01|4712-12-31|HOME|456 Oak Avenue||Chicago|IL|60601|US|Y
+DATA|PersonAddress|CUSTOM|EMP003|2024-03-10|4712-12-31|HOME|789 Pine Road|Suite 200|Los Angeles|CA|90001|US|Y
